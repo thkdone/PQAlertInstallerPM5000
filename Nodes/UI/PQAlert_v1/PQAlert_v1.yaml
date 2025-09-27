@@ -1,0 +1,61 @@
+Name: PQAlert_v1
+Type: FolderType
+Children:
+- File: Devices/Devices.yaml
+- File: Users/Users.yaml
+- Name: generalSettings
+  Id: g=bd084714f5f34f0a0887ecdd43b3d67e
+  Type: BaseObjectType
+  Children:
+  - Name: SenderEmailAddresss
+    Id: g=b44bfd2dc9c751d014eb0b60cb070ceb
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "example@example.com"
+  - Name: SenderEmailPassword
+    Id: g=86c14730538b60378917bf43fdb1a902
+    Type: BaseDataVariableType
+    DataType: Password
+  - Name: SMTPHostname
+    Id: g=e15b0af45d0d72207ea1eae6c204aa89
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "smtp.example.com"
+  - Name: SMPTPort
+    Id: g=a9a96bc18f561ea96c852f5a811039c4
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 587
+  - Name: EnableSSL
+    Id: g=a31aed30b35637191ab65571d32b151c
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: status
+    Id: g=cfbf675b4e0ca518bb7793aeb70066e5
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: LogReadFrequency
+    Id: g=91863b8e27b369bb4f5e7dc8b4c0ffe4
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 60
+- File: Types/Types.yaml
+- File: UIObjects/UIObjects.yaml
+- File: Engine/Engine.yaml
+- Name: ns=4;LibraryReference
+  Type: ObjectLibraryReference
+  DataType: ObjectLibraryReferenceDataType
+  Value: 
+   {
+    "TypeId": {
+     "Id": 72,
+     "Namespace": 4
+    },
+    "Body": {
+     "libraryGuid": "7aa6fcf64362ba2c8c69464941d0cb51",
+     "objectGuid": "1f40306e2f83a685b74d0ce027457849",
+     "objectVersion": 1,
+     "highestIgnoredVersion": 0
+    }
+   }

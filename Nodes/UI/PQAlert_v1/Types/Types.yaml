@@ -1,0 +1,566 @@
+Name: Types
+Type: FolderType
+Children:
+- Name: PQAlert_User
+  Id: g=a8173d15b61f49f36799435c36ab8832
+  Supertype: PMNotification_SuperTypeObject
+  Children:
+  - Name: nameToDisplay
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: Name
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: LastName
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: email
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: eventsDefinitions
+    Type: PMNotification_eventsDefinitions
+    Children:
+    - Name: Voltage_Swell
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Voltage Swell"
+    - Name: Voltage_Sag
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Voltage Sag"
+    - Name: Imbalance
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Imbalance"
+    - Name: Power_Frequency
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Power Frequency"
+    - Name: Voltage_DC_Offset
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Voltage DC Offset"
+    - Name: Voltage_THD
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Voltage THD"
+    - Name: Current_THD
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Current THD"
+    - Name: IEEE1159_Over_Voltage
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "IEEE1159 Over Voltage"
+    - Name: IEEE1159_Under_Voltage
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "IEEE1159 Under Voltage"
+    - Name: Voltage_TID
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Voltage TID"
+    - Name: Current_TID
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Current TID"
+    - Name: IEEE1159_Voltage_Fluctuations
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "IEEE1159 Voltage Fluctuations"
+    - Name: Voltage_Transient
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Voltage Transient"
+    - Name: WSB_Sag
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WSB Sag"
+    - Name: WSB_Swell
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WSB Swell"
+    - Name: WSB_Transient
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WSB Transient"
+    - Name: WSB_Command
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "WSB Command"
+    - Name: IEEE1159_Swell
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "IEEE1159 Swell"
+    - Name: IEEE1159_Sag
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "IEEE1159 Sag"
+    - Name: IEEE1159_Interruption
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "IEEE1159 Interruption"
+    - Name: EN61000_4_30_Mains_Signaling
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "EN61000 4 30 Mains Signaling"
+    - Name: EN61000_4_30_Under_Deviation
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "EN61000 4 30 Under Deviation"
+    - Name: EN61000_4_30_Over_Deviation
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "EN61000 4 30 Over Deviation"
+    - Name: Command_Trigger
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 1
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Command Trigger"
+    - Name: Heartbeat
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 2
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "Heartbeat"
+    - Name: PQEvent
+      Type: PMNotification_Definition
+      Children:
+      - Name: Selected
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: DeviceType
+        Type: BaseDataVariableType
+        DataType: PMNotification_deviceType
+        Value: 2
+      - Name: nameToDisplay
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PQEvent"
+  - Name: deviceDefinitions
+    Type: BaseObjectType
+  - Name: isActive
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: UserStatus
+    Type: PMNotification_DeviceStatus
+    Children:
+    - Name: connectionStatus
+      Type: BaseDataVariableType
+      DataType: CommunicationStatus
+    - Name: lastError
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "No errors recorded"
+    - Name: responseTimeMS
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: deviceType
+      Type: BaseDataVariableType
+      DataType: PMNotification_deviceType
+    - Name: successfulConnTime
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: lastErrorTimestamp
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: wasScannedBefore
+      Type: BaseDataVariableType
+      DataType: Boolean
+- Name: PQAlert_PowerMonitor
+  Id: g=913f402f1ed0c811362a4f48dbd6ba6f
+  Supertype: PMNotification_Device
+  Children:
+  - Name: nameToDisplay
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: httpEnable
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: ipAddress
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "0.0.0.0"
+    - Name: port
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 80
+    - Name: connectionTimeout
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 5000
+  - Name: DeviceStatus
+    Type: PMNotification_DeviceStatus
+    Children:
+    - Name: connectionStatus
+      Type: BaseDataVariableType
+      DataType: CommunicationStatus
+    - Name: lastError
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "No errors recorded"
+    - Name: responseTimeMS
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: deviceType
+      Type: BaseDataVariableType
+      DataType: PMNotification_deviceType
+      Value: 1
+    - Name: successfulConnTime
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: lastErrorTimestamp
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: wasScannedBefore
+      Type: BaseDataVariableType
+      DataType: Boolean
+  - Name: emailEnable
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: PowerQualityEvents
+    Type: PMNotification_PowerQualityEvents
+  - Name: NominalVoltage
+    Type: BaseDataVariableType
+    DataType: Float
+    Value: 110.0
+  - Name: AdditionalInformationLine1
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AdditionalInformationLine2
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AdditionalInformationLine3
+    Type: BaseDataVariableType
+    DataType: String
+- Name: PQAlert_iSense
+  Id: g=a2c9b47ba20411400c450d4ab063439a
+  Supertype: PMNotification_Device
+  Children:
+  - Name: nameToDisplay
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: httpEnable
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: ipAddress
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "0.0.0.0"
+    - Name: port
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 80
+    - Name: connectionTimeout
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 5000
+  - Name: DeviceStatus
+    Type: PMNotification_DeviceStatus
+    Children:
+    - Name: connectionStatus
+      Type: BaseDataVariableType
+      DataType: CommunicationStatus
+    - Name: lastError
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "No errors recorded"
+    - Name: responseTimeMS
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: deviceType
+      Type: BaseDataVariableType
+      DataType: PMNotification_deviceType
+      Value: 2
+    - Name: successfulConnTime
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: lastErrorTimestamp
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: wasScannedBefore
+      Type: BaseDataVariableType
+      DataType: Boolean
+  - Name: emailEnable
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: PowerQualityEvents
+    Type: PMNotification_PowerQualityEvents
+  - Name: Credentials
+    Type: BaseDataVariableType
+    DataType: String
+    Children:
+    - Name: user
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: password
+      Type: BaseDataVariableType
+      DataType: Password
+  - Name: NominalVoltage
+    Type: BaseDataVariableType
+    DataType: Float
+    Value: 110.0
+  - Name: AdditionalInformationLine1
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AdditionalInformationLine2
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AdditionalInformationLine3
+    Type: BaseDataVariableType
+    DataType: String

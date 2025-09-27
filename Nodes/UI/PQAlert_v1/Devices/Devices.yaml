@@ -1,0 +1,195 @@
+Name: Devices
+Id: g=e06ee74fe0894cf0fa07fdb2ad71ec76
+Type: FolderType
+Children:
+- Name: PQAlert_iSense1
+  Id: g=c81929912204980ec4bf69b37e5525d3
+  Type: PQAlert_iSense
+  Children:
+  - Name: nameToDisplay
+    Id: g=ee92870b5a50f835ae48f2cb0b9309f3
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "DataCenter-iSense"
+  - Name: httpEnable
+    Id: g=f89b92946bd2507b80c35ba27679bd23
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: ipAddress
+      Id: g=1ab9e3aede174770b1a620f4a87bb77c
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "192.168.1.50"
+    - Name: port
+      Id: g=da55c280114822538aa6b3df4375c083
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 80
+    - Name: connectionTimeout
+      Id: g=52c8f8a10d77e4fba8e7933ffa54e34d
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 5000
+  - Name: DeviceStatus
+    Id: g=e2f1fa3c611d7a57ffe5a2e50f045df0
+    Type: PMNotification_DeviceStatus
+    Children:
+    - Name: connectionStatus
+      Id: g=21c3781c48b58f92577016967bb2c2ae
+      Type: BaseDataVariableType
+      DataType: CommunicationStatus
+    - Name: lastError
+      Id: g=0845924b570f18df173cac4f469b2418
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "No errors recorded"
+    - Name: responseTimeMS
+      Id: g=08bb833a5eb3caa9293fed439a156e30
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: deviceType
+      Id: g=b59d7b729b354ad5da5e2f138b9b1bf8
+      Type: BaseDataVariableType
+      DataType: PMNotification_deviceType
+      Value: 2
+    - Name: successfulConnTime
+      Id: g=d693f5772f185cc0e23f9cd7bec4ffd5
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: lastErrorTimestamp
+      Id: g=dff7eebb47f8ceb8b082706be7ccaa25
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: wasScannedBefore
+      Id: g=e0b4da956f6c4988e3c0ec007ba54386
+      Type: BaseDataVariableType
+      DataType: Boolean
+  - Name: emailEnable
+    Id: g=9e3d67b7ea1e5c860238285ca58b9eb8
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: PowerQualityEvents
+    Id: g=63a974723601bff67e1d194eaae63503
+    Type: PMNotification_PowerQualityEvents
+  - Name: Credentials
+    Id: g=a3eeaf7a4839460bf6e01741b4611c44
+    Type: BaseDataVariableType
+    DataType: String
+    Children:
+    - Name: user
+      Id: g=2cc07cde734a824ce93432f2e3a77ade
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: password
+      Id: g=0a81d5d8436579acf7f5e79be87e2af6
+      Type: BaseDataVariableType
+      DataType: Password
+  - Name: NominalVoltage
+    Id: g=fc172ad0916faf1ad5b572a5a942a98c
+    Type: BaseDataVariableType
+    DataType: Float
+    Value: 110.0
+  - Name: AdditionalInformationLine1
+    Id: g=4df1f3410dfa40816d95586dee4fbcbd
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AdditionalInformationLine2
+    Id: g=9da0945349459b9f9fb028de19fda2c4
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AdditionalInformationLine3
+    Id: g=eda29717ab0a46926a10d0a399bdfc82
+    Type: BaseDataVariableType
+    DataType: String
+- Name: PQAlert_PowerMonitor1
+  Id: g=5386a541ab68a4c548bec8eba0f2d184
+  Type: PQAlert_PowerMonitor
+  Children:
+  - Name: nameToDisplay
+    Id: g=7e9c8c1ee728f9be9496226c19b4792d
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "PM5K_001"
+  - Name: httpEnable
+    Id: g=60a916858b4c1f0531e769dc688e8219
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: ipAddress
+      Id: g=44199928ecc487504e598ff7c03f8904
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "192.168.1.51"
+    - Name: port
+      Id: g=174259e889ef45fab7367dfd937488ad
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 80
+    - Name: connectionTimeout
+      Id: g=59db70724f5e5da0ea8a6f1563e90892
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 5000
+  - Name: DeviceStatus
+    Id: g=f61928853805c1350696f7a34de2d965
+    Type: PMNotification_DeviceStatus
+    Children:
+    - Name: connectionStatus
+      Id: g=7e98969229c66ba06ae0b4097938ddfe
+      Type: BaseDataVariableType
+      DataType: CommunicationStatus
+    - Name: lastError
+      Id: g=bf09f1c31ce9456bef6a90f89b74e542
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "No errors recorded"
+    - Name: responseTimeMS
+      Id: g=ef1aabd30ec4ccd9fdcca75a3ed87285
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: deviceType
+      Id: g=85935aafa0f6108210bcc46f51006c30
+      Type: BaseDataVariableType
+      DataType: PMNotification_deviceType
+      Value: 1
+    - Name: successfulConnTime
+      Id: g=e07d4aee3e1c868eae69070d2a76123b
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: lastErrorTimestamp
+      Id: g=7df4f724ebb5adfdc848f237128b3e48
+      Type: BaseDataVariableType
+      DataType: DateTime
+      Value: "1988-02-28T00:00:00.0000000"
+    - Name: wasScannedBefore
+      Id: g=44cb3734786c03fc538c58f2490ca78c
+      Type: BaseDataVariableType
+      DataType: Boolean
+  - Name: emailEnable
+    Id: g=0264e65dcc747791f517fed79f77bd3a
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: PowerQualityEvents
+    Id: g=760d09d7d6e448b0ef044c5c65dcbbeb
+    Type: PMNotification_PowerQualityEvents
+  - Name: NominalVoltage
+    Id: g=1b8998767be8e0cb367a970bc38a2dc2
+    Type: BaseDataVariableType
+    DataType: Float
+    Value: 480.0
+  - Name: AdditionalInformationLine1
+    Id: g=985957dd5c26c9cb6028b810b27a2e9e
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AdditionalInformationLine2
+    Id: g=d80f623637ee683da61fd15e8b666848
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AdditionalInformationLine3
+    Id: g=8cb3b1fd7a818c4edcfeb5501bb07efd
+    Type: BaseDataVariableType
+    DataType: String

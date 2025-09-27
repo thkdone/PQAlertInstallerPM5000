@@ -1,0 +1,35 @@
+Name: NetLogic
+Type: NetLogicCategoryFolder
+Children:
+- Name: PQAlertInstaller
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: BehaviourStartPriority
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Name: installationPath
+    Type: BaseDataVariableType
+    DataType: NodeId
+    Value: {"IdType":2,"Id":"d943f7b0fcaf4cdaa0e0b4f9f96f111c","Namespace":7}
+  - Class: Method
+    Name: Step1_InstallNuGetDependencies
+  - Class: Method
+    Name: Step2_InstallLibraryContent
+  - Name: ns=4;LibraryReference
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 4
+      },
+      "Body": {
+       "libraryGuid": "7aa6fcf64362ba2c8c69464941d0cb51",
+       "objectGuid": "2bba9e79ed7b54c9bd88e53b07386b7a",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }
